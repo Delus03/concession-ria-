@@ -1,0 +1,38 @@
+import java.util.Scanner;
+
+public class Carro {
+    String marca;
+    String modelo;
+    String cor;
+    String km;
+    int ano;
+    public static void main(String[] args){
+        System.out.println("Bem vindo ao CADD MOTORS");
+        System.out.println("ESCOLHE UM CARRO!!");
+        Carro Carro1 = new Carro();
+        
+        Carro1.marca = "fiat";
+        Carro1.modelo = "Uno";
+        Carro1.ano = 1999;
+        
+        Carro1.fiatuno1999();
+        Carro1.golg42008();
+        Carro1.exibirdados();
+    
+    Scanner Scanner = new Scanner(System.in);
+    System.out.println("escolhe um modelo: ");
+    String Admotors = Scanner.nextLine();
+    System.out.println("Bem vido ao!" + Admotors );
+    }
+    public void fiatuno1999() {
+        System.out.println("fiat uno 1999");
+    }
+    public void golg42008() {
+        System.out.println("gol g4 2008");
+}
+public void exibirdados() {
+        System.out.println("marca: " + this.marca);
+        System.out.println("modelo: " + this.modelo);
+        System.out.println("ano: " + this.ano);
+}
+}
